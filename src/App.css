@@ -194,3 +194,46 @@ h1 {
   margin-bottom: 25px;
   font-size: 16px;
 }
+
+/* 8. Estilo Moderno para Upload de Arquivo */
+.file-drop-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px; 
+  border: 2px dashed #bdc3c7; 
+  border-radius: 10px; 
+  background-color: #f8f9fa; 
+  cursor: pointer; 
+  transition: all 0.3s ease; 
+  text-align: center;
+}
+
+.file-drop-area:hover {
+  border-color: #3498db;
+  background-color: #ebf5fb;
+}
+
+.file-drop-area.has-file {
+  border-color: #27ae60; 
+  background-color: #eafaf1; 
+}
+
+/* 9. Animação de Carregamento (Spinner) */
+.spinner {
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%; 
+  border-top: 4px solid #ffffff; 
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite; 
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px; 
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

@@ -5,6 +5,8 @@ import EventCreate from "./pages/eventCreate";
 import Dashboard from "./pages/dashboard";
 import "./App.css";
 import LoginSimulator from "./pages/loginSimulator";
+import FileAnalysis from "./pages/fileAnalysis";
+import PhishingSimulator from "./pages/phishingSimulator";
 
 function App() {
   return (
@@ -17,6 +19,8 @@ function App() {
           <Route path="/events" element={<EventList />} />
           <Route path="/create" element={<EventCreate />} />
           <Route path="/login-sim" element={<LoginSimulator />} />
+          <Route path="/file-analysis" element={<FileAnalysis />} />
+          <Route path="/phishing-sim" element={<PhishingSimulator />} />
         </Routes>
       </div>
     </BrowserRouter>

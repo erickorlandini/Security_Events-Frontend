@@ -1,0 +1,6 @@
+[LOG DE ACESSO - 2026-05-03]
+User-Agent: Mozilla/5.0
+Tentativa de Login: admin' OR '1'='1' /*
+Busca realizada: <script>alert('Sessão roubada!')</script>
+Status: Falha na autenticação.
+Ação suspeita: DROP TABLE usuarios; --
